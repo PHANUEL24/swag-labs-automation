@@ -5,7 +5,7 @@ It follows the Page Object Model for maintainable and scalable test automation.
 
 ## Java Version
 
-- 11 (Ensure your environment uses Java 17 or compatible)
+- 11 (Ensure your environment uses Java 11 or compatible)
 
 ## Project Structure
 
