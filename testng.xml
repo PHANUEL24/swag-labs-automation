@@ -1,0 +1,22 @@
+<suite name="Swag Labs Test Suite" parallel="true">
+    <listeners>
+        <listener class-name="listeners.TestListener"/>
+    </listeners>
+    <test name="Login Tests">
+        <classes>
+            <class name="tests.LoginTest"/>
+        </classes>
+    </test>
+
+    <test name="User Journey Tests">
+        <classes>
+            <class name="tests.UserJourneyTest"/>
+        </classes>
+    </test>
+
+<!--    <test name="Login Fail Tests">-->
+<!--        <classes>-->
+<!--            <class name="tests.LoginFailTest"/>-->
+<!--        </classes>-->
+<!--    </test>-->
+</suite>
